@@ -1,3 +1,5 @@
+<img width="1919" height="909" alt="image" src="https://github.com/user-attachments/assets/932e9663-eb6d-49e3-8d8b-a86724c2fc94" />
+
 # 🍅 TotallyNormalPomodoro
 
 > A completely normal Pomodoro timer that will absolutely help you focus.
